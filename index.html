@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-slate-900 text-slate-100 min-h-screen font-sans">
+    <header class="bg-slate-800 shadow-md sticky top-0 z-50 py-6 px-4">
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4"
+      >
+        <h1 class="text-2xl font-bold tracking-wider text-amber-400">
+          Movie<span class="text-white">Finder</span>
+        </h1>
+
+        <form
+          name="search-form"
+          class="container mx-auto px-4 py-2 flex justify-center"
+        >
+          <input
+            type="search"
+            name="query"
+            placeholder="type movie name"
+            class="w-full p-3 bg-slate-700 text-white placeholder-slate-400 rounded-l-lg outline-none focus:ring-2 focus:ring-amber-400 transition-all border-none"
+            required
+          />
+          <button
+            class="p-3 bg-amber-400 hover:bg-amber-600 font-semibold text-slate-950 rounded-r-lg transition-colors px-5"
+          >
+            Search
+          </button>
+        </form>
+      </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8">
+      <div
+        id="status-message"
+        class="text-center text-lg text-slate-400 my-8 hidden"
+      ></div>
+
+      <div
+        id="movies-grid"
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"
+      ></div>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
+
